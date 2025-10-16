@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pendu Coins | Buy & Sell Coins</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #232526, #414345);
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #111;
+      padding: 15px;
+      font-size: 1.5em;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    main {
+      margin-top: 50px;
+    }
+    button {
+      background: #00b894;
+      border: none;
+      color: white;
+      padding: 15px 25px;
+      margin: 10px;
+      border-radius: 10px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #019170;
+    }
+    footer {
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+    .coin-counter {
+      font-size: 2em;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>💰 Pendu Coins</header>
+
+  <main>
+    <h2>Buy • Sell • Earn Coins</h2>
+    <p>Safe | Easy | Rewarding</p>
+
+    <div class="coin-counter">
+      Coins in circulation: <span id="counter">0</span>
+    </div>
+
+    <div>
+      <button onclick="alert('Coming Soon: Buy Coins Feature!')">Buy Coins</button>
+      <button onclick="alert('Coming Soon: Sell Coins Feature!')">Sell Coins</button>
+      <button onclick="alert('Coming Soon: Earn Coins Feature!')">Earn Coins</button>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 PenduCoins | All Rights Reserved
+  </footer>
+
+  <script>
+    // Simple animated counter
+    let count = 0;
+    const counter = document.getElementById("counter");
+    setInterval(() => {
+      count += Math.floor(Math.random() * 10) + 1;
+      counter.textContent = count.toLocaleString();
+    }, 1000);
+  </script>
+</body>
+</html>
